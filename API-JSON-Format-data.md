@@ -23,17 +23,17 @@ on/off등 상태 변환 명령을 위한 객체
 {
     "message":{
         "title":"요청 및 결과 제목",
-        "message":"상세한 내용"
+        "description":"상세한 내용"
     },
     "action":[
             {
-            "object":"",
+            "object":"현재 객체 정보",
             "data":{
                 //각 Send API의 data
             }
         }
     ],
-    "state":""
+    "state":"요청 상태"
 }
 ```
 
@@ -47,11 +47,11 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 
 ```json
 {
-    "title":"",
-    "start-date":"",
-    "end-date":"",
+    "title":"캘린터 제목",
+    "start-date":"시작 시간",
+    "end-date":"끝 시간",
     "allday":true,
-    "description":"",
+    "description":"캘린더 상세한 내용",
 }
 ```
 
@@ -76,14 +76,6 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 
 ```json
 {
-    "id":""
+    "id":"삭제할 캘린더 id"
 }
-```
-
-## Result
-
-서버 내 처리 결과에 대한 객체
-
-```json
-
 ```
