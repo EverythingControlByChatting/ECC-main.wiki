@@ -8,6 +8,8 @@ ECC는 MSA(Micro Service Architecture) 방식으로 개발하여 각 플랫폼�
 전체 서버를 관리한다.  
 여러 서버에서 전달받는 데이터에 대한 로그를 남기고 다른 서버로 잘 전달해준다.
 
+[[Main Server|Main]]
+
 ## Chating
 
 **채팅으로 제어 가능한 UX 제공**
