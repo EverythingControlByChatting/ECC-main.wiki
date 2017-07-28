@@ -1,4 +1,4 @@
-각 API의 object는 역할마다 비슷하지만 다른 Object Type을 가지고 있다
+각 API의 Object는 비슷하지만 다른 Object Type을 가지고 있다
 
 ## Switch
 
@@ -85,6 +85,10 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 ```
 
 ## Message
+
+직접 상태 및 message를 보내기 위한 객체
+
+`"object":"message"`
 
 ```json
 {

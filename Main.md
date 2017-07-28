@@ -9,7 +9,7 @@ URL : (Main server url)/webhooks
 
 ### Common Format
 
-[[object format|API-JSON-Format-object]]
+[[Object Format|API-JSON-Format-object]]
 
 ### Payload
 
