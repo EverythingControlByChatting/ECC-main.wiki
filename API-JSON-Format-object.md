@@ -14,3 +14,5 @@
     "data"://각 Send API의 data
 }
 ```
+
+* `time`은 [Unix time](https://en.wikipedia.org/wiki/Unix_time)을 따른다.

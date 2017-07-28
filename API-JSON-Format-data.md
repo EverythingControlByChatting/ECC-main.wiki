@@ -1,4 +1,4 @@
-각 API의 object는 기능마다 비슷하지만 다른 Object Type을 가지고 있다
+각 API의 object는 역할마다 비슷하지만 다른 Object Type을 가지고 있다
 
 ## Switch
 
@@ -27,21 +27,25 @@ on/off등 상태 변환 명령을 위한 객체
     },
     "action":[
             {
-            "object":"현재 객체 정보",
-            "data":{
-                //각 Send API의 data
-            }
+            "object":"data 객체 정보",
+            "data"://각 Send API의 data
         }
     ],
+    "level":"요청 레벨",
     "state":"요청 상태"
 }
 ```
+
+* `action`은 Array로 되어있고 결제 승인 후의 행동의 순서를 의미한다.
 
 ## Calendar
 
 Calendar에 데이터를 CRUD 때 사용하는 객체
 
 `"object":"calendar"`
+
+* `start-date`, `end-date`의 시간은 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) 표준에 따른다.
+  > **ex)** 2017-07-28T14:07:48+09:00
 
 ### Create
 
@@ -61,7 +65,7 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 [
     {
         "id":"캘린터 id",
-        //create와 동일
+        //Create와 동일
     }
 ]
 ```
@@ -69,7 +73,7 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 ### Update
 
 ```json
-//read와 동일
+//Read의 Array안 Object와 동일
 ```
 
 ### Delete
@@ -77,5 +81,15 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 ```json
 {
     "id":"삭제할 캘린더 id"
+}
+```
+
+## Message
+
+```json
+{
+    "state":"",
+    "publisher":"",
+    "subscriber":"",
 }
 ```
