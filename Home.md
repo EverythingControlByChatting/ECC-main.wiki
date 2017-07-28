@@ -4,4 +4,4 @@
 
 ## Servers
 
-[[servers 문서 참고|servers]];
+[[servers 문서 참고|servers]]
