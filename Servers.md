@@ -1,0 +1,1 @@
+ECC는 MSA(Micro Service Architecture) 방식으로 개발하여 각 플랫폼당 하나의 서버를 두고 있습니다.
