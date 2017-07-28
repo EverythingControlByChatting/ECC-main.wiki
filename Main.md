@@ -11,27 +11,11 @@ URL : (Main server url)/webhooks
 
 #### Common Format
 
-```json
-{
-    "object":"현재 객체 정보",
-    "from-server":"보내는 서버",
-    "to-server":"받아야할 서버",
-    "time":1458692752478,
-    "data":{
-        //각 Send API의 data
-    }
-}
-```
+[[object format|API-JSON-Format-object]]
 
-#### Payload
+#### Response
 
-|Field Name|Description|Type|
-|:--|:--|:--|
-|`object`|`data`의 타입|String|
-|`from-server`|보내는 서버|String|
-|`to-server`|받아야 할 서버|String|
-|`time`|보낸 시간|Number|
-|`data`|각 send API에 따른 Data 값|Object|
+200 OK HTTP
 
 ### Send
 
