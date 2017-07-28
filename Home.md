@@ -4,4 +4,4 @@
 
 ## Servers
 
-[Servers 문서 참고](/Servers);
+[[servers 문서 참고|servers]];
