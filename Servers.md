@@ -15,6 +15,7 @@ ECC는 MSA(Micro Service Architecture) 방식으로 개발하여 각 플랫폼�
 **채팅으로 제어 가능한 UX 제공**
 
 
+
 ### 지원 가능 플랫폼
 
 * Slack

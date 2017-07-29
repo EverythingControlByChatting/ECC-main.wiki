@@ -8,6 +8,7 @@
 Main 서버는 다음과 같은 Webhook을 가지고 있다.
 
 * **URL** : (Main server url)/webhook
+* **[HTTP Request Method](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)** : POST
 
 ### Common Format
 
