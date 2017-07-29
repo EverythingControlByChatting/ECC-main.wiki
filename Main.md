@@ -11,7 +11,9 @@ Main 서버는 다음과 같은 Webhook을 가지고 있다.
 
 ### Common Format
 
-[[Object Format|API-JSON-Format-object]]
+#### Object Format
+
+[[상세 Object Format|API-JSON-Format-object]]
 
 #### Object
 
@@ -26,8 +28,10 @@ Main 서버는 다음과 같은 Webhook을 가지고 있다.
 |`object`|`data`의 타입|String|
 |`data`|[[각 send API에 따른 Data 값|API-JSON-Format-data]]|Object|
 
-* `to-server`를 참고하여 `state`수정 한 객체 그대로 보내는 서버로 전송한다.
+* `to-server`를 참고하여 객체 그대로 `보내는 서버`로 전송한다.
 
 ### Response
 
-수신 했을 경우 200 OK HTTP
+(HTTP status code)[https://en.wikipedia.org/wiki/List_of_HTTP_status_codes]에 따른다
+
+> 일반적으로 수신 했을 경우 200 OK HTTP

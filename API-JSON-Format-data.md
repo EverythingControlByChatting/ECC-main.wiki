@@ -13,6 +13,8 @@ on/off등 상태 변환 명령을 위한 객체
 }
 ```
 
+* `target`과 `state`는 목표로 하는 플랫폼 정보를 참고할 것
+
 ## Approval
 
 결재, 승인을 위한 객체
@@ -36,7 +38,9 @@ on/off등 상태 변환 명령을 위한 객체
 }
 ```
 
-* `action`은 Array로 되어있고 결제 승인 후의 행동의 순서를 의미한다.
+* `action`은 Array로 되어있고 결제 승인 후의 [[행동|API-JSON-Format-data]]의 순서를 의미한다.
+* `level`은 결재 승인권자의 레벨을 의미한다(자세한 내용 [[Office|Office]])
+* `state`는 현재 요청의 상태를 의미한다 (자세한 내용 [[Office|Office]])
 
 ## Calendar
 
@@ -44,18 +48,16 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 
 `"object":"calendar"`
 
-* `start-date`, `end-date`의 시간은 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) 표준에 따른다.
-  > **ex)** 2017-07-28T14:07:48+09:00
-
 ### Create
 
 ```json
 {
-    "title":"캘린터 제목",
+    "calendar":"목표 캘린더 id",
+    "title":"캘린더 이벤트 제목",
     "start-date":"시작 시간",
     "end-date":"끝 시간",
     "allday":true,
-    "description":"캘린더 상세한 내용",
+    "description":"캘린더 이벤트 상세한 내용",
 }
 ```
 
@@ -64,7 +66,7 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 ```json
 [
     {
-        "id":"캘린터 id",
+        "id":"캘린터 이벤트 id",
         //Create와 동일
     }
 ]
@@ -80,9 +82,15 @@ Calendar에 데이터를 CRUD 때 사용하는 객체
 
 ```json
 {
-    "id":"삭제할 캘린더 id"
+    "id":"삭제할 캘린더 이벤트 id"
 }
 ```
+
+* `start-date`, `end-date`의 시간은 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) 표준에 따른다.
+  > **ex)** 2017-07-28T14:07:48+09:00
+
+* `allday`는 종일 여부 정보 이다  
+  **boolean** 값이고 **true**로 설정할 경우 `start-date`와 `end-date`값은 무시한다
 
 ## Message
 
