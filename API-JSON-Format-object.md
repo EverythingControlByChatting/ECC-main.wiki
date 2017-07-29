@@ -11,17 +11,15 @@
     "time":1458692752478,
     "state":"처리 상태",
     "object":"현재 객체 정보",
-    "data"://각 Send API의 data리
+    "data"://각 Send API의 data
 }
 ```
-
-## Rule
 
 ### start-server
 
 * 값(타입)
 
-  |Type|Server|
+  |Type|Server Name|
   |:--|:--|
   |`main`|Main|
   |`chatting`|Chatting|
@@ -31,8 +29,7 @@
 
 ### publisher-id
 
-  - 객체 생성 id는 서버끼리 주고 받는다
-  - 값의 변경이 있더라도 목표한 작업이 끝날때 까지 최초의 id값을 계속 사용한다
+  - 내부 JSON 객체의 값의 변경이 있더라도 목표한 작업이 끝날때 까지 최초의 id값을 계속 사용한다
   - 값 설정 방법  
     `"각 출발 서버 내의 id아이디 생성 규칙에 따른 id"`
 
