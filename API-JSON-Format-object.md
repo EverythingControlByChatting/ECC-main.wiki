@@ -20,6 +20,7 @@
 ### start-server
 
 * 값(타입)
+
   |Type|Server|
   |:--|:--|
   |`main`|Main|
@@ -42,6 +43,7 @@
 ### state
 
 * 값(타입)은 다음과 같다
+
   |Type|Description|
   |:--|:--|
   |`begining`|시작|
