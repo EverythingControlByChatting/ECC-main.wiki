@@ -2,6 +2,6 @@
 
 ## Recive
 
-[[공통 Receive|2-1-Receive]]
+[[공통 Receive|2.1-Receive]]
 
 ## Send
