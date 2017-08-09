@@ -20,9 +20,15 @@ ECC는 MSA(Microservice Architecture) 방식으로 개발하여 각 플랫폼당
 
 **채팅으로 여러 플랫폼을 제어 가능한 UX 제공**
 
-* 캘린더에 일정(Event) 등록, 알람, 수정, 삭제 기능
-* 캘린더에 등록된 하루, 주말 일정(Event) 브리핑 기능
+
+* 외부 플랫폼 컨트롤 기능
+  - 캘린더
+    + 일정(Event) 등록, 알람, 수정, 삭제 기능
+    + 캘린더에 등록된 하루, 주말 일정(Evnet) 브리핑 기능
+  - IoT
+    + 에어컨 컨트롤 기능
 * 업무 지시, 보고, 결제 기능
+ 업무 지시, 보고, 결제 기능
 
 
 ### 지원 가능 플랫폼
@@ -51,6 +57,14 @@ ECC는 MSA(Microservice Architecture) 방식으로 개발하여 각 플랫폼당
 
 
 
+## IoT
+
+**하드웨어적 장비 컨트롤**
+
+* Air Conditioner
+
+
+
 ## Office
 
 **사무 관련 기능 지원**
@@ -66,11 +80,3 @@ ECC는 MSA(Microservice Architecture) 방식으로 개발하여 각 플랫폼당
 
 각종 정보를 적절히 표시한다.
 Web Page에서도 컨트롤 가능한 UI/UX 지원한다.
-
-
-
-## IoT
-
-**하드웨어적 장비 컨트롤**
-
-* Air Conditioner
