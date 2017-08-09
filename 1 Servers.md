@@ -64,6 +64,9 @@ ECC는 MSA(Microservice Architecture) 방식으로 개발하여 각 플랫폼당
 * Air Conditioner
 
 
+[[IoT Server 문서 참고|1.4-IoT]]
+
+
 
 ## Office
 
@@ -71,6 +74,9 @@ ECC는 MSA(Microservice Architecture) 방식으로 개발하여 각 플랫폼당
 
 결제 및 확인을 컨트롤 한다.
 업무 지시 기능을 지원한다.
+
+
+[[Office Server 문서 참고|1.5-Office]]
 
 
 
